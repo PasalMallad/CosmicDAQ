@@ -1,1 +1,1 @@
-"# CosmicDAQ" 
+# CosmicDAQ 
